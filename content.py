@@ -58,7 +58,7 @@ OPTION_1_1 = (
     "- Emissão de Certificados e Diplomas\n"
     "- Atividade domiciliar (problema de locomoção de aluno)\n\n"
     "Devem ser solicitados via requerimento eletrônico pelo link:\n"
-    "https://www.ifsc.edu.br/en/web/campus-garopaba/registro-academico-secretaria"
+    "https://vivaa.garopaba.ifsc.edu.br/"
 )
 
 # Resposta curta e direta para o serviço mais perguntado: justificar falta.
