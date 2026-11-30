@@ -4,10 +4,19 @@ Chatbot em Flask com PLN (classificador de intenção por similaridade de
 texto) para entender mensagens livres, além do menu numérico tradicional,
 e um painel para a secretaria gerenciar as demandas recebidas.
 
+**Protótipo hospedado:** https://marilia.pythonanywhere.com/
+
+## Tecnologias
+
+- Python e Flask (servidor e rotas)
+- Jinja2, HTML, CSS e JavaScript (interface do chat e do painel)
+- SQLite (banco de dados)
+- PLN em Python puro (TF-IDF + similaridade de cosseno), sem scikit-learn, scipy ou joblib
+
 ## Estrutura do projeto
 
 ```
-ifsc_bot/
+ifsc_bot_piloto/
 ├── app.py             -> rotas Flask (/, /start, /chat, /admin/*)
 ├── bot.py             -> lógica/máquina de estados do chatbot
 ├── content.py         -> todos os textos e palavras-chave (edite aqui!)
@@ -18,6 +27,7 @@ ifsc_bot/
 ├── train_model.py     -> (opcional) confere os exemplos de treino do PLN
 ├── requirements.txt
 ├── painel.db                    -> criado automaticamente (não versionar)
+├── .secret_key                  -> chave da sessão, gerada na 1ª execução (não versionar)
 ├── nlu/
 │   ├── training_data.py         -> frases de exemplo de cada intenção (edite aqui!)
 │   └── classifier.py            -> PLN em Python puro (TF-IDF + cosseno)
@@ -28,11 +38,26 @@ ifsc_bot/
     └── admin_demanda.html  -> tela de status/parecer de uma demanda
 ```
 
+## Instalação
+
+Pré-requisito: Python 3.14 (versão em que o protótipo foi desenvolvido e testado: 3.14.4).
+
+```bash
+# 1. Entre na pasta do projeto
+cd ifsc_bot_piloto
+
+# 2. (Recomendado) crie e ative um ambiente virtual
+python -m venv venv
+venv\Scripts\activate          # Windows
+# source venv/bin/activate     # Linux/macOS
+
+# 3. Instale as dependências
+pip install -r requirements.txt
+```
+
 ## Como rodar localmente
 
 ```bash
-cd ifsc_bot
-pip install -r requirements.txt
 python criar_admin.py      # cadastra o atendente do painel (senha forte, digitada sem aparecer)
 python app.py
 ```
@@ -53,7 +78,14 @@ Resposta: { "reply": "mensagem de boas-vindas + menu" }
 ```
 POST /chat
 Body: { "user_id": "identificador-do-usuario", "message": "1" }
-Resposta: { "reply": "texto de resposta do bot" }
+Resposta: { "reply": "texto de resposta do bot", "intent": "...", "confidence": 0.0,
+            "modo": "PLN", "demanda_id": 1, "pedir_feedback": true }
+```
+
+**Registrar a avaliação "Isso resolveu sua dúvida?"**
+```
+POST /feedback
+Body: { "user_id": "identificador-do-usuario", "demanda_id": 1, "resolvido": true }
 ```
 
 O `user_id` pode ser qualquer identificador único da conversa: um ID de
@@ -222,5 +254,12 @@ use os dados apenas para o trabalho e apague ou anonimize ao final.
 5. **Múltiplos atendentes**: já é possível cadastrar vários com
    `python criar_admin.py nome`; falta uma tela no painel para isso e para
    trocar a própria senha.
-6. **Segurança básica**: quando for para produção, considerar rate
-   limiting na rota `/chat` para evitar abuso, e usar HTTPS.
+6. **Segurança em escala**: o limite de tentativas e de mensagens já existe,
+   mas fica em memória; para vários processos do servidor, mover para um
+   armazenamento compartilhado (como Redis) e manter o HTTPS.
+7. **RAG**: avaliar uma etapa de recuperação e geração como complemento ao
+   classificador, para dúvidas fora das intenções cadastradas.
+
+## Autoria
+
+Marília S Rodrigues — Sistema para internet, IFSC Câmpus Garopaba. Orientador: André Luiz.
