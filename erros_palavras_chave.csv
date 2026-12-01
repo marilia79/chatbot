@@ -1,0 +1,25 @@
+﻿mensagem;esperado;obtido;confianca
+queria trancar o curso por um semestre, como faço?;1.1;1.2;
+desisti do curso, como faço pra sair oficialmente?;1.1;1.2;
+quero cursar apenas uma disciplina, sem ser aluno regular;1.1;fora_de_escopo;
+ontem nao consegui vir pra aula, estava com febre;justificativa_ausencia;fora_de_escopo;
+fiquei internado e perdi uma semana de aula, o que devo fazer?;justificativa_ausencia;fora_de_escopo;
+gostaria de conhecer as opcoes de formacao que o ifsc garopaba oferece, principalmente na area de tecnologia;1.2;fora_de_escopo;
+quando abre o proximo vestibular?;1.3;fora_de_escopo;
+tem vaga sobrando em algum curso?;1.3;1.2;
+como faço pra participar do sisu do ifsc?;1.3;fora_de_escopo;
+mano tem inscrição aberta pra algum curso agr?;1.3;1.2;
+como consigo uma vaga de estágio pela escola?;2;1.3;
+o campus vai ter feira de profissoes esse ano?;2;fora_de_escopo;
+preciso de carta de apresentação pra estagiar;2;fora_de_escopo;
+Sou dono de uma empresa aqui em Garopaba e temos interesse em contratar estagiários dos cursos do IFSC. Com quem devo falar para divulgar as vagas?;2;1.2;
+to passando por um momento dificil e queria conversar com alguem da psicologia;3;fora_de_escopo;
+posso ser liberado mais cedo na sexta pra ir no medico?;3;fora_de_escopo;
+preciso de ajuda financeira para pagar o transporte;3;fora_de_escopo;
+Meu filho está tendo dificuldade de adaptação na escola e eu gostaria de conversar com alguém da coordenação pedagógica para entender como podemos ajudá-lo.;3;fora_de_escopo;
+tem alguem pra me atender agora?;4;fora_de_escopo;
+boa tardeee pessoal;cortesia;4;
+oii, td bem?;cortesia;fora_de_escopo;
+muito obrigada, ajudou bastante!;cortesia;fora_de_escopo;
+grato pela atenção;cortesia;fora_de_escopo;
+tá bom, até amanhã então;cortesia;fora_de_escopo;

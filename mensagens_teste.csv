@@ -1,0 +1,53 @@
+mensagem;esperado
+queria trancar o curso por um semestre, como faço?;1.1
+desisti do curso, como faço pra sair oficialmente?;1.1
+preciso do meu diploma, onde eu solicito?;1.1
+gostaria de saber como solicitar segunda chamada de uma avaliacao;1.1
+preciso fazer uma validaçao de disciplina q ja fiz em outra faculdade;1.1
+Olá, boa tarde. Sou aluno do curso técnico e gostaria de saber como faço para solicitar o reingresso, pois tranquei a matrícula no ano passado e agora quero voltar a estudar.;1.1
+quero cursar apenas uma disciplina, sem ser aluno regular;1.1
+ontem nao consegui vir pra aula, estava com febre;justificativa_ausencia
+como faço pra abonar minha falta?;justificativa_ausencia
+fiquei internado e perdi uma semana de aula, o que devo fazer?;justificativa_ausencia
+preciso justificar uma auzencia;justificativa_ausencia
+qual o prazo pra justificar falta?;justificativa_ausencia
+Bom dia! Semana passada tive que viajar por causa do falecimento de um familiar e acabei não indo às aulas. Posso justificar essas faltas? Como é o procedimento?;justificativa_ausencia
+que cursos tem ai no campus de garopaba?;1.2
+tem faculdade ou so curso tecnico?;1.2
+vcs oferecem curso de gastronomia?;1.2
+me manda a lista dos cursos;1.2
+gostaria de conhecer as opcoes de formacao que o ifsc garopaba oferece, principalmente na area de tecnologia;1.2
+ate quando vai a inscricao do processo seletivo?;1.3
+quando abre o proximo vestibular?;1.3
+tem vaga sobrando em algum curso?;1.3
+como faço pra participar do sisu do ifsc?;1.3
+mano tem inscrição aberta pra algum curso agr?;1.3
+como consigo uma vaga de estágio pela escola?;2
+o campus vai ter feira de profissoes esse ano?;2
+sou jornalista e queria falar com a assessoria de comunicação;2
+preciso de carta de apresentação pra estagiar;2
+Sou dono de uma empresa aqui em Garopaba e temos interesse em contratar estagiários dos cursos do IFSC. Com quem devo falar para divulgar as vagas?;2
+to passando por um momento dificil e queria conversar com alguem da psicologia;3
+existe bolsa pra aluno de baixa renda?;3
+posso ser liberado mais cedo na sexta pra ir no medico?;3
+preciso de ajuda financeira para pagar o transporte;3
+Meu filho está tendo dificuldade de adaptação na escola e eu gostaria de conversar com alguém da coordenação pedagógica para entender como podemos ajudá-lo.;3
+tem alguem pra me atender agora?;4
+isso aqui nao ajuda, passa pra uma pessoa de verdade;4
+atendente por favor;4
+queria conversar com um humano;4
+boa tardeee pessoal;cortesia
+oii, td bem?;cortesia
+muito obrigada, ajudou bastante!;cortesia
+grato pela atenção;cortesia
+tá bom, até amanhã então;cortesia
+o refeitorio abre a que horas?;fora_de_escopo
+qual a senha do wifi do campus?;fora_de_escopo
+onde posso estacionar minha moto?;fora_de_escopo
+a biblioteca abre aos sabados?;fora_de_escopo
+qual o telefone do diretor?;fora_de_escopo
+vcs tem time de futsal?;fora_de_escopo
+como recupero minha senha do sigaa?;fora_de_escopo
+qual a previsao do tempo pra amanha?;fora_de_escopo
+me conta uma piada;fora_de_escopo
+quanto custa a mensalidade?;fora_de_escopo
